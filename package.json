@@ -1,6 +1,8 @@
 {
   "dependencies": {
     "@types/jsonwebtoken": "^9.0.5",
-    "jsonwebtoken": "^9.0.2"
+    "dotenv": "^8.2.0",
+    "jsonwebtoken": "^9.0.2",
+    "node-fetch": "^3.3.2"
   }
 }
